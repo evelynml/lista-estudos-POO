@@ -9,7 +9,7 @@ public class Voo {
     }
 
     public int proximoLivre() {
-        for (int i = 0; i < ocupadas.length; i++) {
+        for (int i=0;i<ocupadas.length;i++) {
             if (!ocupadas[i]) {
                 return i + 1;
             }
@@ -18,13 +18,13 @@ public class Voo {
 
 
     public boolean verifica(int cadeira) {
-        if (cadeira < 1 || cadeira > ocupadas.length) return false;
+        if (cadeira<1 || cadeira>ocupadas.length) return false;
         return ocupadas[cadeira - 1];
     }
 
 
     public boolean ocupa(int cadeira) {
-        if (cadeira < 1 || cadeira > ocupadas.length || ocupadas[cadeira - 1]) return false;       
+        if (cadeira<1 || cadeira>ocupadas.length || ocupadas[cadeira - 1]) return false;       
         
         ocupadas[cadeira - 1] = true;
         return true;
