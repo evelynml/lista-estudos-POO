@@ -27,7 +27,7 @@ public class Vetor {
 
     public String get(int posi){
         if(!valida(posi)) return null;
-        return vetor[posi];            
+        return this.vetor[posi];            
     }
 
     public boolean valida(int posi){
